@@ -1,0 +1,54 @@
+body{
+    display:flex;
+    justify-content:center;
+    margin-top:50px;
+    font-family:sans-serif;
+}
+.game{
+    width:600px;
+    height:200px;
+    border:2px solid black;
+    position:relative;
+    overflow:hidden;
+    background-image: url("fond.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position:center;
+}
+#dino{
+    width:40px;
+    height:40px;
+    position:absolute;
+    bottom:0;
+    left:50px;
+    background-image: url("dino.jpg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    
+}
+#score{
+    color: whitesmoke;
+}
+#obstacle{
+    width:40px;
+    height:40px;
+    position:absolute;
+    bottom:0;
+    background-image: url("souris.jpg");
+    background-size: contain;
+    background-repeat: no-repeat;
+
+}
+button{
+    display: block;
+    margin-left: auto;
+    color:green;
+    background-color: darkblue;
+    cursor: pointer;
+    border-radius: 5px;
+    width: 60px;
+    height: 30px;
+}
+button:hover{
+    background-color:navy;
+}
